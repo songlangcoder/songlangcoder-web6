@@ -1,0 +1,43 @@
+{
+  "name": "Glossy Nails - Luxury Nail Salon",
+  "short_name": "Glossy Nails",
+  "description": "Premium nail care services in Tampa, Florida",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#3d2817",
+  "theme_color": "#d4af37",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "logo.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["beauty", "health"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Book Appointment",
+      "short_name": "Book",
+      "description": "Book a nail appointment",
+      "url": "/dat-lich.html",
+      "icons": [{ "src": "logo.jpg", "sizes": "192x192" }]
+    },
+    {
+      "name": "Services",
+      "short_name": "Services",
+      "description": "View our services",
+      "url": "/dich-vu.html",
+      "icons": [{ "src": "logo.jpg", "sizes": "192x192" }]
+    }
+  ]
+}
+
